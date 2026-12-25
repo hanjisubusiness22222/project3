@@ -1,5 +1,5 @@
 ## 📊 [국내 반도체 브리핑] 삼성전자 & SK하이닉스
-> 기준 일시: **2026-12-24 23:37:19 KST**  *(GitHub Actions 자동 갱신)*
+> 기준 일시: **2026-12-25 23:29:47 KST**  *(GitHub Actions 자동 갱신)*
 
 ### 🇰🇷 국내 주식 (국장: 삼성전자 & SK하이닉스)
 > *💡 종목명 또는 [확인] 링크를 클릭하면 네이버 증권 공식 시세 페이지에서 실시간 가격을 바로 대조 검증할 수 있습니다.*
@@ -10,11 +10,11 @@
 
 ### 📰 핵심 뉴스 피드
 #### 🔹 삼성전자 (`005930`)
-- [오산시의회·삼성전자, 반도체 하수처리수 재이용·오산천 환경 영향 점검](https://news.google.com/rss/articles/CBMib0FVX3lxTE5wYk1fbUlKamFnT2JxYlBJUzJnTUR0ZHFLLTUxbUNRZjJBMm5Ndy04WlRVZ0wwQUtES1NLWWFIU05hNWRjRlpKcExvUUswZ1hkNmUydXlZY2dvaE10enhzZFRWSW1WemI4VE9qWmlFWQ?oc=5) `[기호일보]`
-- [삼성전자, 레조낙과 맞손…韓·日 차세대 반도체 동맹](https://news.google.com/rss/articles/CBMiWkFVX3lxTE9JRkNYTno3NjZoWGRjUGZxY3lUZkNtM0FBcWx6SW9DTUhteFRiVnVfelg3bGwwX2NmQ1R2anh0R0MzNTNGbUdWOGZtLW5KOExDN0VtTlNjTlZOUQ?oc=5) `[한국경제]`
-- [[게시판] 삼성전자 반도체, 협력사 임직원·가족 초청 영화관람 행사](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ZMEwzYXhiQzVzQkVxRlRlRENuazBsWWVYVUx1R0luX0VITFQtNDZrMnV4ZTJRNWFBdTZMcGJ5V1ZXcEN2M2xqLXl2dkJxN1BJdkF4VzM4OFVmVzjSAWBBVV95cUxOT1M4OGFuX3pYa01SVW9hZTZ5V2ZSeFpGbHVzUVp5Wjk5cTVaZl9odTJoS2RBc0ZuVGFzTUNYcEx1YlZFNG0wTW1hRFVBZVFKU3MxRm01SVNfUUl3aE1OZ1M?oc=5) `[연합뉴스]`
+- [삼성전자 주가 전망 2026: 증권가 목표주가 23만 ~ 60만 원, 시각차가 벌어진 이유](https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEZBaDJhYU1lSV81ZHpzQVhwS3kzUFFSZV9WS1hqdzdQYWc0NU9aVDFsV1Rwb0h4aVBldG90UHRxX2lqNDJJR2YwYnhweHAzZ05NMkxYaHZMSk9WVnJWakhuWFZMdC1VbVhPdHZpb2UwVzlua00yTE13ZTVYeDc0allkWVNXaGZEdWxPeEhn?oc=5) `[Mitrade]`
+- [AI 반도체로 돈 벌더니…삼성전자, 남는 돈 굴려 이자만 7조 불렸다](https://news.google.com/rss/articles/CBMiTkFVX3lxTE85cFAwVGdQXzVZTTlWNW9nbzhGV0RHWklTN3JkLXVsdE95ck5URFRBSFU1emk2RkNHY3VIbnB1VXk2cTgxSmdSc2lyM1VaUQ?oc=5) `[전자신문]`
+- [삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVBsdno2dXhHVzRGeFFHSDcwaW8zNlBZMFNhekU2eVZZN0R4WU5TSXBwSmZmTUNlRXBQVmtQTUZEcENYc1NsY0Q4TF9MYzVxcDZ2QXBVdlE3UQ?oc=5) `[한국경제]`
 
 #### 🔹 SK하이닉스 (`000660`)
 - [용인 SK하이닉스 반도체클러스터 공사현장서 끼임 사고](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1zY1M4WlNHUWxUR0VBa2RzMnBUZE9ubThubkNzcWpUWmJxNWRsVmQyaG9JektvdGJBV1hzOFBKMERJOEVoaFlPVHJqY1BqVVJZc0dHdWFZcExJckXSAWBBVV95cUxQME55ZjZOLWo3dUV1ZmtoQmZWNkxvdllkLWZ1RzB1TUJvSHhUTmFLZVZGT3BxZ28wU0s4dTZobEhTZXpFZlJLUzVBaVQ2d3c2c21rLV9EWXFjTkVDcDhWYUk?oc=5) `[연합뉴스]`
-- [SK하이닉스, AI·반도체 펀드에 13조4000억원 출자…글로벌 AI 생태계 투자 확대](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9EeGc0T1p6ZzV3bG9QODlBX3NYdDVBQ1I5WlV2ZlVGLWkwMFYzR1RRUm53MGIya09CVWJnQ1p6V0M3T3BMSExzcWFqcm12S2tJb01iQzRxazctT2hGZTBycENNYWNyeGM?oc=5) `[인공지능신문]`
-- [SK하이닉스 "AI·반도체 펀드에 13조4천억원 출자"](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xUGpkUC12b2FTcnZFZVdVUVpWU19XR0JvZWlydjVxLTRlSldyMFlRdC13M3lfRG5pRWdOdlVmTHZuc2xpcmh1Mm80MmRpV0ZqRjBDanRfLVBkMklNZzlCbk9CZHl1cDA?oc=5) `[연합뉴스TV]`
+- [삼성 반도체 기술 빼내 SK하이닉스에 시연…로펌 대표 구속기소](https://news.google.com/rss/articles/CBMidkFVX3lxTE55Sk1uQmZyVWxxby1TVkIzbjlPWnYyZGR0a0dUNVFEQy1lQld5YkQ3SUQtelRKSzRxZWZVZk5FR3ZTSW1wRU5HWGgybmN2SG5pWktKUlFPSkdaZFgwMndqNWlDS3lfWXJ4RUxBOThoQVlkd1VZOWc?oc=5) `[동아일보]`
+- [삼성전자는 팔고 SK하이닉스는 샀다…반도체 투톱 경영진의 엇갈린 선택](https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3ZVBsdno2dXhHVzRGeFFHSDcwaW8zNlBZMFNhekU2eVZZN0R4WU5TSXBwSmZmTUNlRXBQVmtQTUZEcENYc1NsY0Q4TF9MYzVxcDZ2QXBVdlE3UQ?oc=5) `[한국경제]`
